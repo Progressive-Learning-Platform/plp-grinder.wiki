@@ -10,7 +10,7 @@ Two roads diverged in a yellow wood, and you must choose:
 1. [Download the source + executable?](https://github.com/zcmoore/plp-grinder/wiki/Getting-Started#source--executable)
 2. [Download only the executable?](https://github.com/zcmoore/plp-grinder/wiki/Getting-Started#executable-only)
 
-## Source + Executable
+## Download the source + executable
 To get PLP-Grinder up and running you are going to need 2 things!
 
 1. [Github Link](https://github.com/zcmoore/plp-grinder.git)
@@ -23,8 +23,11 @@ Once it is cloned, make sure to download Rust! You can download the Linux/Mac/Wi
 
 ## Building PLP-Grinder
 
-Once you have cloned it onto your computer. Open up a command prompt or anything of that sort
+Once you have cloned it onto your computer. Open up a command prompt / terminal in the root directory of the repository.
+type in cargo build.
+This may take a while as it will have to download the dependencies!
+Your all set stud. Skip on down to  [Running PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki/Getting-Started#running-plp-grinder)!
 
-## Executable Only
+## Download only the executable
 
 ## Running PLP-Grinder
