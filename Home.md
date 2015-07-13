@@ -1,6 +1,7 @@
 1. [What is PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki#what-is-plp-grinder)
 2. [Why Use PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki#why-use-plp-grinder)
 3. [PLP-Grinder Design Choices](https://github.com/zcmoore/plp-grinder/wiki#plp-grinder-design-choices)
+
 ## What is PLP-Grinder?
 
 Learning assembly can be difficult for many people when first tackling it. PLP-Grinder is a program that aims to ease the transition to assembly. If someone is coming from a background of a higher level programming language, it would be beneficial to see how that code may compile/assemble into assembly! PLP-Grinder takes high level Java code from Java 7 or below and translates it to assembly!
