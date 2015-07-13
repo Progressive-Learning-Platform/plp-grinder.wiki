@@ -1,3 +1,5 @@
+![](http://plp.asu.edu/wp-content/uploads/2014/03/cropped-plp_logo11.png)
+
 1. [What is PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki#what-is-plp-grinder)
 2. [Why Use PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki#why-use-plp-grinder)
 3. [PLP-Grinder Design Choices](https://github.com/zcmoore/plp-grinder/wiki#plp-grinder-design-choices)
