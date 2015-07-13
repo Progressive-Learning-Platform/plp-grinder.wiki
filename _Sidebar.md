@@ -1,5 +1,4 @@
 * [Home](https://github.com/zcmoore/plp-grinder/wiki)
 * [Getting Started](https://github.com/zcmoore/plp-grinder/wiki/Getting-Started)
-* [Executable Flags](https://github.com/zcmoore/plp-grinder/wiki/Executable-Flags)
 * [How To Use](https://github.com/zcmoore/plp-grinder/wiki/How-To-Use)
 * [FAQ](https://github.com/zcmoore/plp-grinder/wiki/FAQ)
