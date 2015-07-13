@@ -6,8 +6,8 @@
 
 Two roads diverged in a yellow wood, and you must choose:
 
-1. [Download the source + executable?](https://github.com/zcmoore/plp-grinder/wiki/Getting-Started#source--executable)
-2. [Download only the executable?](https://github.com/zcmoore/plp-grinder/wiki/Getting-Started#executable-only)
+1. [Are you a user?](https://github.com/zcmoore/plp-grinder/wiki/User-Getting-Started)
+2. [Are you a contributor?](https://github.com/zcmoore/plp-grinder/wiki/Contributor-Getting-Started)
 
 ## Download the source + executable
 To get PLP-Grinder up and running you are going to need 2 things!
