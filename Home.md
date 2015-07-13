@@ -1,4 +1,4 @@
-1. [What is PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki#What)
+1. [What is PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki#what-is-plp-grinder)
 
 ## What is PLP-Grinder?
 
