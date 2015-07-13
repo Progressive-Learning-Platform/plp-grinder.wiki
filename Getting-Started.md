@@ -43,3 +43,9 @@ There are several flags you can append to this:
 3. -a / --annotate BLANK. Where BLANK is nothing! This flag will annotate the outputted assembly file with what is going on. 
 4. -m / --map BLANK. Where BLANK is nothing! This flag with enable mapping of line numbers from Java source to output asm source.
 
+So a sample execution might be:
+
+grinder.exe -s BasicArithmatic.java 
+
+If you just want to run the .exe by double clicking on it make sure you have sampleData/BasicArithmatic.java
+
