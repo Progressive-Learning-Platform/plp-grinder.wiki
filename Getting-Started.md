@@ -1,7 +1,6 @@
 ## Content
 1. [Getting PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki/Getting-Started#getting-plp-grinder)
 2. [Building PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki/Getting-Started#building-plp-grinder)
-3. [Running PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki/Getting-Started#running-plp-grinder)
 
 ## Getting PLP-Grinder
 
@@ -27,6 +26,6 @@ Once you have cloned it onto your computer. Open up a command prompt / terminal 
 type in cargo build.
 This may take a while as it will have to download the dependencies!
 
-Your all set stud. Skip on down to  [Running PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki/Getting-Started#running-plp-grinder)!
+Your all set stud. Skip on down to  [Running PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki/How-To-Use#running-plp-grinder)!
 
 ## Download only the executable
