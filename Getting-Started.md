@@ -26,8 +26,20 @@ Once it is cloned, make sure to download Rust! You can download the Linux/Mac/Wi
 Once you have cloned it onto your computer. Open up a command prompt / terminal in the root directory of the repository.
 type in cargo build.
 This may take a while as it will have to download the dependencies!
+
 Your all set stud. Skip on down to  [Running PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki/Getting-Started#running-plp-grinder)!
 
 ## Download only the executable
 
 ## Running PLP-Grinder
+
+Open up a terminal in the same folder as the grinder.exe or point to the directory that contains it.
+
+There are several flags you can append to this:
+
+1. -s / --src NAME. Where NAME is the path to the source file you are trying to compile. If no src is specified sampleData/BasicArithmatic.java is used.
+
+2. -d / --dest NAME. Where NAME is the path to the root output folder. This is set to output/ by default. Specify your output directory with no /.
+3. -a / --annotate BLANK. Where BLANK is nothing! This flag will annotate the outputted assembly file with what is going on. 
+4. -m / --map BLANK. Where BLANK is nothing! This flag with enable mapping of line numbers from Java source to output asm source.
+
