@@ -1,4 +1,4 @@
-## Download the source + executable
+## Download the source
 To get PLP-Grinder up and running you are going to need 2 things!
 
 1. [Github Link](https://github.com/zcmoore/plp-grinder.git)
