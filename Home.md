@@ -1,16 +1,19 @@
 ![](http://plp.asu.edu/wp-content/uploads/2014/03/cropped-plp_logo11.png)
 
-1. [What is PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki#what-is-plp-grinder)
-2. [Why Use PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki#why-use-plp-grinder)
-3. [PLP-Grinder Design Choices](https://github.com/zcmoore/plp-grinder/wiki#plp-grinder-design-choices)
+1. [What is PLP](https://github.com/zcmoore/plp-grinder/wiki#what-is-plp)
+2. [What is PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki#what-is-plp-grinder)
+3. [Why Use PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki#why-use-plp-grinder)
+
+## What is PLP?
+
+The Progressive Learning Platform is a set of tools and computer architecture aimed at providing students a smooth transition from high-level programming to assembly. Throughout this wiki, PLP is primarily used as a reference to the PLP-assembly language.
+
+More information about PLP can be found [here](https://plp.asu.edu/). Specifics about PLP syntax and architecture can be found [here](https://code.google.com/p/progressive-learning-platform/wiki/UserManual).
 
 ## What is PLP-Grinder?
 
-Learning assembly can be difficult for many people when first tackling it. PLP-Grinder is a program that aims to ease the transition to assembly. If someone is coming from a background of a higher level programming language, it would be beneficial to see how that code may compile/assemble into assembly! PLP-Grinder takes high level Java code from Java 7 or below and translates it to assembly!
+PLP-Grinder is a Java to PLP compiler with a focus on education. Users should be able to observe a close correlation between their Java code, and the PLP output of Grinder. For this reason, compiler optimizations are purposely kept at a minimum.
 
 ## Why Use PLP-Grinder
 
-PLP-Grinder takes a learning approach rather than the route of most compilers. It's commonplace for compilers to do complicated and fancy optimization tricks to speed up your code. But in doing so, it's natural for that code to become less readable. PLP-Grinder does not optimize the given code and instead, directly translates the code into assembly.
-
-## PLP-Grinder Design Choices
-In the pursuit of assisting learning PLP-Grinder does not support everything out of the Java 7 language. 
+Learning assembly can be difficult at first. PLP-Grinder helps to ease that transition by offering a glimpse of how high-written code may function at a low level in assembly. Additionally, it allows students to adjust their coding projects, and observe the direct relationship between their changes and the changes to the PLP output.
