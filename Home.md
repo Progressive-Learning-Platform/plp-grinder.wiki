@@ -1,4 +1,5 @@
-![](https://drive.google.com/file/d/0B4UlGOKmgRPrVTFjVVRvdGlvUG8/view?usp=sharing)
+![](https://avatars3.githubusercontent.com/u/12837063?v=3&s=200) 
+#**PLP-GRINDER**
 
 1. [What is PLP](https://github.com/zcmoore/plp-grinder/wiki#what-is-plp)
 2. [What is PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki#what-is-plp-grinder)
