@@ -11,3 +11,9 @@ To start **contributing** to the Grinder project, you may need a bit more. If yo
 1. Rust. Grinder is built using Rust V1.1.0 and PLP assembly. You can install Rust [here](http://www.rust-lang.org/). If you're new to Rust, you can get started [here](http://rustbyexample.com/).
 2. A PLP assembler. You'll need this to test your code before pulling it in.
 3. The [source code](https://github.com/zcmoore/plp-grinder). We recommend forking the repository.
+
+## Building the Project
+
+Grinder uses Cargo as our build tool. Once you've cloned the repo on your local machine, navigate to the root directory (the one with a "Cargo.toml" file) and execute the command "cargo build"
+
+The resulting executable will be created in the "target" directory
