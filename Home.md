@@ -11,3 +11,7 @@ PLP-Grinder is a Java to PLP compiler with a focus on education. Users should be
 ## Why Use PLP-Grinder
 
 Learning assembly can be difficult at first. PLP-Grinder helps to ease that transition by offering a glimpse of how high-written code may function at a low level in assembly. Additionally, it allows students to adjust their coding projects, and observe the direct relationship between their changes and the changes to the PLP output.
+
+## How Do I Start?
+
+Check out our [Getting Started](https://github.com/zcmoore/plp-grinder/wiki/Getting-Started) page for information on how to get the latest version, how to use Grinder, and how to get involved with its development.
