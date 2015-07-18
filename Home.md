@@ -1,10 +1,3 @@
-![](https://avatars3.githubusercontent.com/u/12837063?v=3&s=200) 
-#**PLP-GRINDER**
-
-1. [What is PLP](https://github.com/zcmoore/plp-grinder/wiki#what-is-plp)
-2. [What is PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki#what-is-plp-grinder)
-3. [Why Use PLP-Grinder](https://github.com/zcmoore/plp-grinder/wiki#why-use-plp-grinder)
-
 ## What is PLP?
 
 The Progressive Learning Platform is a set of tools and computer architecture aimed at providing students a smooth transition from high-level programming to assembly. Throughout this wiki, PLP is primarily used as a reference to the PLP-assembly language.
