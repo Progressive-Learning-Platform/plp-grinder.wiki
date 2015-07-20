@@ -2,7 +2,7 @@
 
 To get started **using** PLP-Grinder, you'll need three things:
 
-1. The latest version of the Grinder executable, which can be found here.
+1. The latest version of the Grinder executable, which can be found [here](https://github.com/zcmoore/plp-grinder/releases).
 2. A PLP assembler (V5 or higher) to run your compiled code. PLPTool is a readily available option, and can be downloaded [here](http://wmulia.org/plptool/).
 3. Java source code. You should write this yourself, but we also have a [sample program](https://github.com/zcmoore/plp-grinder/tree/master/sampleData) for your convenience.
 
